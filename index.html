@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الرئيسية | كود لوب</title>
+<meta name="description" content="مؤسسة كود لوب لتقنية المعلومات - تصميم وبرمجة المواقع والتطبيقات في المملكة العربية السعودية">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div id="loader">
+  <img class="loader-logo-img" src="assets/images/logo-white.webp" alt="كود لوب">
+  <div class="loader-bar"><i></i></div>
+</div>
+<div id="pt-overlay"></div>
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+<div id="scrollProgress"></div>
+<a class="wa-float" href="https://wa.me/966558706532" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+  <svg viewBox="0 0 24 24" fill="#fff"><path d="M17.6 6.32A7.85 7.85 0 0 0 12.05 4a7.94 7.94 0 0 0-6.9 11.9L4 20l4.2-1.1a7.9 7.9 0 0 0 3.85 1h.01A7.94 7.94 0 0 0 20 12a7.86 7.86 0 0 0-2.4-5.68zm-5.55 12.2h-.01a6.6 6.6 0 0 1-3.36-.92l-.24-.14-2.5.65.67-2.43-.16-.25a6.58 6.58 0 0 1 10.2-8.2 6.5 6.5 0 0 1 1.95 4.65 6.6 6.6 0 0 1-6.55 6.64zm3.6-4.93c-.2-.1-1.17-.58-1.35-.64-.18-.07-.31-.1-.44.1-.13.2-.5.64-.62.77-.11.13-.23.15-.42.05a5.4 5.4 0 0 1-1.6-.98 5.98 5.98 0 0 1-1.1-1.37c-.12-.2 0-.3.09-.4.09-.1.2-.24.3-.36.1-.12.13-.2.2-.34.06-.13.03-.25-.02-.35-.05-.1-.44-1.06-.6-1.45-.16-.38-.32-.33-.44-.33h-.37c-.13 0-.34.05-.52.25-.18.2-.68.66-.68 1.62 0 .96.7 1.88.8 2.01.1.13 1.38 2.1 3.34 2.95.47.2.83.32 1.12.41.47.15.9.13 1.24.08.38-.06 1.17-.48 1.33-.94.16-.46.16-.86.11-.94-.05-.09-.18-.14-.38-.24z"/></svg>
+</a>
+
+
+<header id="siteHeader">
+  <div class="container nav-wrap">
+    <a href="index.html" class="logo"><img class="logo-img logo-img-white" src="assets/images/logo-white.webp" alt="كود لوب"><img class="logo-img logo-img-dark" src="assets/images/logo-dark.webp" alt="كود لوب"></a>
+    <nav>
+      <ul>
+        <li><a href="index.html" style="color:var(--primary)">الرئيسية</a></li>
+        <li><a href="about.html">عن الشركة</a></li>
+        <li class="has-mega"><a href="services.html">الخدمات</a>
+          <div class="mega-menu">
+            <a class="mega-item" href="service-web-design.html"><span class="mi">01</span><span>تصميم المواقع<small>مواقع احترافية بأداء عالٍ</small></span></a>
+            <a class="mega-item" href="service-app-dev.html"><span class="mi">02</span><span>تطبيقات الجوال<small>iOS و Android</small></span></a>
+            <a class="mega-item" href="service-marketing.html"><span class="mi">03</span><span>التسويق الإلكتروني<small>إعلانات ونمو</small></span></a>
+            <a class="mega-item" href="service-seo.html"><span class="mi">04</span><span>تحسين محركات البحث<small>SEO احترافي</small></span></a>
+            <a class="mega-item" href="services.html#hosting"><span class="mi">05</span><span>الاستضافة والدومين<small>موثوقة وسريعة</small></span></a>
+            <a class="mega-item" href="services.html#branding"><span class="mi">06</span><span>الهوية البصرية<small>شعار وتصميم</small></span></a>
+          </div>
+        </li>
+        <li><a href="portfolio.html">أعمالنا</a></li>
+        <li><a href="blog.html">المدونة</a></li>
+        <li><a href="contact.html">اتصل بنا</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary magnetic">اطلب الآن</a>
+    </div>
+    <div class="burger" id="burger"><span></span><span></span><span></span></div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">الرئيسية</a>
+  <a href="about.html">عن الشركة</a>
+  <a href="services.html">الخدمات</a>
+  <a href="portfolio.html">أعمالنا</a>
+  <a href="blog.html">المدونة</a>
+  <a href="contact.html">اتصل بنا</a>
+</div>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-photo"><img src="assets/images/hero-office.webp" alt="مقر مؤسسة كود لوب" id="heroPhoto"></div>
+  <div class="noise"></div>
+  <span class="float-shape s1"></span>
+  <span class="float-shape s2"></span>
+  <span class="float-shape s3"></span>
+  <span class="float-shape s4"></span>
+  <div class="hero-inner">
+    <img class="hero-mark" src="assets/images/icon-white.webp" alt="" style="margin-inline:auto;">
+    <h1>
+      <span class="line"><span>نُحوّل أفكارك</span></span>
+      <span class="line"><span class="grad-text">إلى واقع <span style="-webkit-text-fill-color:#fff;color:#fff;background:none;">رقمي</span></span></span>
+    </h1>
+    <p class="sub">مؤسسة تقنية سعودية بخبرة تتجاوز 10 أعوام، معتمدة رسمياً لدى منشآت ووزارة التجارة ومنصة اعتماد ومصلحة الزكاة والدخل — نصمم ونبرمج مواقع وتطبيقات تدفع أعمالك للأمام.</p>
+    <div class="cta-row">
+      <a href="#contact" class="btn btn-primary magnetic">ابدأ مشروعك
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="#about" class="btn btn-ghost magnetic" style="color:#fff;border-color:rgba(255,255,255,.28);">تعرف علينا</a>
+    </div>
+    <div class="hero-badges">
+      <div class="hero-badge"><i></i>معتمدون رسمياً في المملكة</div>
+      <div class="hero-badge"><i></i>+100 مشروع ناجح</div>
+      <div class="hero-badge"><i></i>رد خلال 30 دقيقة</div>
+    </div>
+    <div class="hero-divider"></div>
+  </div>
+  <div class="scroll-indicator"><div class="mouse"><i></i></div>مرر للأسفل</div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="container">
+    <div class="stat-card" data-reveal="scale"><div class="stat-num" data-count="10" data-suffix="+">0</div><div class="stat-label">سنوات من النجاح</div></div>
+    <div class="stat-card" data-reveal="scale"><div class="stat-num" data-count="98" data-suffix="%">0</div><div class="stat-label">عملاء سعداء</div></div>
+    <div class="stat-card" data-reveal="scale"><div class="stat-num" data-count="100" data-suffix="+">0</div><div class="stat-label">مشروع ناجح</div></div>
+    <div class="stat-card" data-reveal="scale"><div class="stat-num" data-count="30" data-suffix=" د">0</div><div class="stat-label">متوسط وقت الرد</div></div>
+  </div>
+</section>
+
+
+<!-- PLATFORM PARTNERS -->
+<section class="section platforms-section" style="padding:90px 0;">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">خدماتنا الأساسية وشركاؤنا</div>
+      <h2>نصمم موقعك وتطبيقك، <span class="grad-text">ونتقن سلة وزد</span></h2>
+      <p>تصميم وبرمجة المواقع والتطبيقات هو صلب عملنا وهدفنا الأساسي، إلى جانب شراكتنا المعتمدة مع أكبر منصتي تجارة إلكترونية في المملكة.</p>
+    </div>
+    <div class="platform-grid">
+      <div class="platform-card webdesign" data-reveal="right">
+        <div class="platform-mark"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg></div>
+        <div class="platform-body">
+          <span class="p-tag">خدمة أساسية</span>
+          <h3>تصميم وبرمجة المواقع الإلكترونية</h3>
+          <p>مواقع احترافية بتصميم مخصص وأداء عالي السرعة، مبنية لتحويل زوارك إلى عملاء حقيقيين.</p>
+        </div>
+      </div>
+      <div class="platform-card appdesign" data-reveal="left">
+        <div class="platform-mark"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+        <div class="platform-body">
+          <span class="p-tag">خدمة أساسية</span>
+          <h3>تصميم وبرمجة تطبيقات الجوال</h3>
+          <p>تطبيقات iOS وAndroid بواجهات سلسة وأداء قوي، مصممة خصيصاً لتحقيق أهداف عملك.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-divider" data-reveal><span>شركاء منصات التجارة الإلكترونية</span></div>
+
+    <div class="platform-grid">
+      <div class="platform-card salla" data-reveal="right">
+        <div class="platform-mark">سلة</div>
+        <div class="platform-body">
+          <span class="p-tag">منصة سلة</span>
+          <h3>تصميم وتخصيص ثيمات سلة</h3>
+          <p>نبني لمتجرك على سلة واجهة مخصصة بالكامل، بأداء عالٍ وتجربة تسوق تزيد من معدل التحويل.</p>
+        </div>
+      </div>
+      <div class="platform-card zid" data-reveal="left">
+        <div class="platform-mark">زد</div>
+        <div class="platform-body">
+          <span class="p-tag">منصة زد</span>
+          <h3>تصميم وتخصيص ثيمات زد</h3>
+          <p>نطوّر ثيمات زد بتصميم عصري ومرن يعكس هوية متجرك ويدعم نموه على المدى الطويل.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual" data-reveal="scale">
+        <div class="orb-ring r1"></div>
+        <div class="orb-ring r2"></div>
+        <div class="orb-ring r3"></div>
+        <div class="orb-core"><span>كود لوب<br>10+ أعوام خبرة</span></div>
+      </div>
+      <div class="about-body">
+        <div class="eyebrow" data-reveal>ماذا نفعل؟</div>
+        <h3 data-reveal>نساعدك للوصول لأهدافك من الفكرة وحتى التنفيذ</h3>
+        <p data-reveal>ثقة صنعها تاريخ، بخبرة أكثر من 10 أعوام في الخدمات التقنية التي ساعدت شريحة كبيرة من المجتمع في إنجاز أعمالهم على أكمل وجه وفي أسرع وقت ممكن. وقد تشرفنا في كود لوب بتقديم الخدمات بأعلى احترافية للعديد من الهيئات والجهات المختلفة.</p>
+        <p data-reveal>مواكبةً لرؤية المملكة 2030، نبتكر حلولاً تقنية تسهّل حياة الأفراد وتزيد إنتاجية الشركات والمشاريع، من خلال:</p>
+        <ol class="about-mission" data-reveal>
+          <li>برمجة مواقع الإنترنت المتقدمة واستضافة المواقع</li>
+          <li>تصميم وبرمجة تطبيقات الأجهزة الذكية</li>
+          <li>خدمات التسويق الإلكتروني</li>
+        </ol>
+        <div class="vision-mission">
+          <div class="vm-card" data-reveal="right">
+            <h4>رؤيتنا</h4>
+            <p>أن يكون العالم العربي رائداً عالمياً في التكنولوجيا، بفريق عمل عربي محترف يرفع المستوى الاقتصادي للبلاد.</p>
+          </div>
+          <div class="vm-card" data-reveal="left">
+            <h4>مهمتنا</h4>
+            <p>مواكبة رؤية 2030 عبر برمجة كل ما يخدم الازدهار الاقتصادي والتعليمي والاجتماعي.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services" style="background:var(--surface);">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">الخدمات</div>
+      <h2>حلول متكاملة للأفراد والشركات <span class="grad-text">والجهات الحكومية</span></h2>
+      <p>نطوّر منتجاتنا باستمرار لتلائم احتياجات عملائنا حول العالم العربي، بخبرة ورؤية حديثة.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" data-reveal>
+        <span class="service-num">01</span>
+        <div class="service-ico"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg></div>
+        <h4>تصميم المواقع الإلكترونية</h4>
+        <p>مواقع احترافية بأسعار منافسة وأفضل جودة، بأسرع وقت وأسهل تواصل.</p>
+      </div>
+      <div class="service-card" data-reveal>
+        <span class="service-num">02</span>
+        <div class="service-ico"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
+        <h4>تصميم وبرمجة تطبيقات الجوال</h4>
+        <p>تطبيقات تلبي احتياجات الشركات والأفراد وتحسّن الأداء بحلول فعالة.</p>
+      </div>
+      <div class="service-card" data-reveal>
+        <span class="service-num">03</span>
+        <div class="service-ico"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg></div>
+        <h4>استضافة وحجز الدومينات</h4>
+        <p>موقعك بأمان وسرعة تناسب احتياجاتك، بأسعار منافسة ووجود مميز.</p>
+      </div>
+      <div class="service-card" data-reveal>
+        <span class="service-num">04</span>
+        <div class="service-ico"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-7-7 18-2.5-7.5L3 11z"/></svg></div>
+        <h4>التسويق الإلكتروني</h4>
+        <p>نوصل إعلانك لعملائك المستهدفين بفعالية عبر إعلانات جوجل.</p>
+      </div>
+      <div class="service-card" data-reveal>
+        <span class="service-num">05</span>
+        <div class="service-ico"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+        <h4>السيو للمواقع والشركات SEO</h4>
+        <p>نحسّن ظهور موقعك في محركات البحث ليتصدر النتائج المشابهة.</p>
+      </div>
+      <div class="service-card" data-reveal>
+        <span class="service-num">06</span>
+        <div class="service-ico"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div>
+        <h4>تصميم شعار وهوية</h4>
+        <p>هوية تجارية تميزك في مجالك وتجعلك تسبق منافسيك.</p>
+      </div>
+      <div class="service-card" data-reveal>
+        <span class="service-num">07</span>
+        <div class="service-ico"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="M22 8l-5 4 5 4V8z"/></svg></div>
+        <h4>فيديو انيميشن</h4>
+        <p>محتوى مرئي متحرك يحكي قصة علامتك التجارية بأسلوب احترافي.</p>
+      </div>
+      <div class="service-card" data-reveal>
+        <span class="service-num">08</span>
+        <div class="service-ico"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8a5 5 0 10-10 0M12 12v9M8 21h8"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h4>إدارة شبكات التواصل الاجتماعي</h4>
+        <p>إدارة احترافية لحساباتك لبناء حضور رقمي قوي ومتفاعل.</p>
+      </div>
+    </div>
+
+    <div class="challenge-strip">
+      <div class="challenge-item" data-reveal><div class="ic">01</div><span>التحول الرقمي</span></div>
+      <div class="challenge-item" data-reveal><div class="ic">02</div><span>أمن المعلومات</span></div>
+      <div class="challenge-item" data-reveal><div class="ic">03</div><span>الأوتوميشن</span></div>
+      <div class="challenge-item" data-reveal><div class="ic">04</div><span>تحسين الكفاءة</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES (dark) -->
+<section class="section dark">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow" style="color:var(--accent);">أهم مميزات التعاقد معنا</div>
+      <h2>نرتقي بمجال تكنولوجيا المعلومات <span class="grad-text">لأجلك</span></h2>
+      <p>تصميمات وبرمجيات فريدة تتناسب مع جميع الأفراد والمؤسسات، بأعلى جودة وأسرع وقت.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card" data-reveal>
+        <span class="feature-num">01</span>
+        <h4>دعم فني متواصل</h4>
+        <p>طاقم من أفضل المهندسين المحترفين والفنيين التقنيين، مستعدون لمساعدتك دائماً.</p>
+      </div>
+      <div class="feature-card" data-reveal>
+        <span class="feature-num">02</span>
+        <h4>دعم البرمجيات المختلفة</h4>
+        <p>نلتزم بدعم موقعك مجاناً، مع تركيب وتحديث وحماية برمجيات السيرفر بشكل دوري.</p>
+      </div>
+      <div class="feature-card" data-reveal>
+        <span class="feature-num">03</span>
+        <h4>الدقة والاحترافية</h4>
+        <p>لا ينتهي عملنا حتى نضمن رضاك التام، بجودة عالية وخدمة موثوقة وأسعار مناسبة.</p>
+      </div>
+    </div>
+
+    <div class="section-head" style="margin-top:90px; margin-bottom:0;" data-reveal>
+      <div class="eyebrow" style="color:var(--accent);">آلية العمل</div>
+      <h2>يتبع ذلك <span class="grad-text">3 خطوات بسيطة</span></h2>
+    </div>
+    <div class="process-row">
+      <div class="process-step" data-reveal="scale"><div class="process-circle">1</div><h4>مقابلة معك</h4><p>نستمع لفكرتك وأهدافك عن قرب لفهم احتياجاتك بدقة.</p></div>
+      <div class="process-step" data-reveal="scale"><div class="process-circle">2</div><h4>اجتماع استشاري</h4><p>نضع معاً خارطة الطريق الأنسب لتحقيق نتائج ملموسة.</p></div>
+      <div class="process-step" data-reveal="scale"><div class="process-circle">3</div><h4>عرض الحلول</h4><p>نقدم عرضاً شاملاً بكل الحلول التي تحتاجها لمشروعك.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="section" id="clients">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">عملاء نفخر بهم</div>
+      <h2>شركاء نجاح <span class="grad-text">من مختلف القطاعات</span></h2>
+    </div>
+  </div>
+  <div class="clients-wrap" data-reveal>
+    <div class="marquee" id="marqueeTrack">
+      <img src="https://codlop.sa/images/clients1247997084.webp" alt="عميل">
+      <img src="https://codlop.sa/images/clients1882896256.webp" alt="عميل">
+      <img src="https://codlop.sa/images/clients922696872.webp" alt="عميل">
+      <img src="https://codlop.sa/images/clients1896167714.webp" alt="عميل">
+      <img src="https://codlop.sa/images/clients1629297030.webp" alt="عميل">
+      <img src="https://codlop.sa/images/clients1207203402.webp" alt="عميل">
+      <img src="https://codlop.sa/images/clients1387779730.webp" alt="عميل">
+      <img src="https://codlop.sa/images/clients1528314394.webp" alt="عميل">
+      <img src="https://codlop.sa/images/clients1345359920.webp" alt="عميل">
+      <img src="https://codlop.sa/images/clients794720865.webp" alt="عميل">
+      <img src="https://codlop.sa/images/clients1199076407.webp" alt="عميل">
+      <img src="https://codlop.sa/images/clients417995132.webp" alt="عميل">
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact" style="background:var(--surface);">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info" data-reveal="right">
+        <div class="eyebrow">اتصل بنا</div>
+        <h3>لأنك تستحق حلولاً موجهة بالكامل نحو تحقيق النتائج</h3>
+        <p>شكراً على اهتمامك بالتواصل معنا، نحن هنا لمساعدتك والإجابة على كل أسئلتك.</p>
+        <a href="tel:+966558706532" class="contact-phone">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.12.9.34 1.79.65 2.65a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.43-1.27a2 2 0 012.11-.45c.86.31 1.75.53 2.65.65A2 2 0 0122 16.92z"/></svg>
+          966 558 70 6532+
+        </a>
+        <div class="promise-block">
+          <h4>لأنك تستحق حلولاً...</h4>
+          <ul class="promise-list" style="margin-top:0;">
+            <li>موجهة لعملائك</li>
+            <li>موجهة نحو النتائج</li>
+            <li>مستقلة لك</li>
+            <li>تحل كل مشاكلك</li>
+            <li>بجودة تستحقها</li>
+            <li>كاملة الشفافية</li>
+          </ul>
+        </div>
+      </div>
+
+      <form class="form-card" id="contactForm" data-reveal="left">
+        <div class="form-row">
+          <div class="field"><input type="text" placeholder=" " required><label>الاسم بالكامل</label></div>
+          <div class="field"><input type="email" placeholder=" " required><label>البريد الإلكتروني</label></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><input type="text" placeholder=" "><label>عنوان الرسالة</label></div>
+          <div class="field"><input type="tel" placeholder=" "><label>رقم الهاتف</label></div>
+        </div>
+        <div class="field" style="margin-bottom:22px;"><textarea placeholder=" " required></textarea><label>نص الرسالة</label></div>
+        <button type="submit" class="btn btn-primary submit-btn magnetic">إرسال الرسالة
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="container">
+    <div class="final-cta-grid">
+      <div class="fc-text" data-reveal="right">
+        <div class="eyebrow">جاهز تبدأ؟</div>
+        <h2>جاهز <span class="grad-text">تتواصل معنا؟</span></h2>
+        <p>احصل على استشارة تقنية مجانية حول مشروعك، واكتشف الحلول التي تناسب أهدافك مع فريق كود لوب.</p>
+        <a href="contact.html" class="btn btn-primary magnetic">تواصل معنا
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="fc-visual" data-reveal="left">
+        <div class="fc-blob"></div>
+        <div class="fc-photo-panel">
+          <img src="assets/images/cta-person-v2.webp" alt="فريق كود لوب جاهز لمساعدتك">
+        </div>
+        <div class="fc-badge b1">
+          <div class="fb-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+          <div><div class="fb-num">100+</div><div class="fb-label">مشروع منجز</div></div>
+        </div>
+        <div class="fc-badge b2">
+          <div class="fb-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M17 8a5 5 0 10-10 0M2 21c0-4.4 4.5-8 10-8s10 3.6 10 8"/></svg></div>
+          <div><div class="fb-num">98%</div><div class="fb-label">عملاء سعداء</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img class="footer-logo-img" src="assets/images/logo-white.webp" alt="كود لوب">
+        <p>نسعى إلى الارتقاء بمجال تكنولوجيا المعلومات من خلال تقديم تصميمات وبرمجيات فريدة تتناسب مع جميع الأفراد والمؤسسات بأعلى جودة وأسرع وقت ممكن.</p>
+        <div class="foot-social">
+          <a href="https://www.facebook.com/Cod-lop-103298078820332/" aria-label="فيسبوك" target="_blank" rel="noopener">f</a>
+          <a href="https://twitter.com/cod_lop" aria-label="إكس" target="_blank" rel="noopener">X</a>
+          <a href="https://www.youtube.com/channel/UChYETiYfFnpAwXzVulCpgoQ" aria-label="يوتيوب" target="_blank" rel="noopener">&#9658;</a>
+          <a href="https://www.linkedin.com/company/cod-lop/mycompany/" aria-label="لينكدإن" target="_blank" rel="noopener">in</a>
+        </div>
+      </div>
+      <div>
+        <h5>الشركة</h5>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html">عن الشركة</a></li>
+          <li><a href="services.html">الخدمات</a></li>
+          <li><a href="portfolio.html">أعمالنا</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>الخدمات</h5>
+        <ul>
+          <li><a href="service-web-design.html">تصميم المواقع الإلكترونية</a></li>
+          <li><a href="service-app-dev.html">برمجة تطبيقات الجوال</a></li>
+          <li><a href="service-marketing.html">التسويق الإلكتروني</a></li>
+          <li><a href="service-seo.html">تحسين محركات البحث SEO</a></li>
+          <li><a href="services.html#hosting">استضافة وحجز الدومينات</a></li>
+          <li><a href="services.html#branding">تصميم شعار وهوية</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>ابقَ على تواصل</h5>
+        <p>اشترك ليصلك كل جديد عن خدماتنا وعروضنا.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); this.querySelector('input').value='تم الاشتراك ✓';">
+          <input type="email" placeholder="بريدك الإلكتروني" required>
+          <button type="submit">اشترك</button>
+        </form>
+        <p style="margin-top:22px;">المملكة العربية السعودية - القصيم - بريدة</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>جميع الحقوق محفوظة © شركة كود لوب لتقنية المعلومات 2026</span>
+      <div class="foot-loc">
+        <span>+966 558 70 6532</span>
+        <span>+966 544 54 7990</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
